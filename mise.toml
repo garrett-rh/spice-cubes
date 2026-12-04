@@ -7,3 +7,6 @@ _.python.venv = { path = ".venv", create = true }
 [tasks.build]
 description="Build cube spices stl"
 run = "uv run python ./src/spice_cubes/main.py"
+
+[settings]
+lockfile = true

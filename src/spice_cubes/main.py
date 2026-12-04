@@ -1,8 +1,9 @@
 from build123d import Box, export_stl, offset, Axis, Align, Pos, Part
+from ocp_viewer import show
 
-width, length, height = 42, 47, 38
+width, length, height = 48, 48, 38
 wall = 1
-side_lip = 6
+side_lip = 8
 bottom_lip = 12
 count = 5
 spacing = length-wall
@@ -34,4 +35,4 @@ part += Pos(0, width/2, 0) *extra
 boxes = [Pos(i * spacing, 0, 0) * part for i in range(count)]
 row = Part() + boxes
 
-export_stl(row, "cube-spices.stl")
+export_stl(part, "cube-spices.stl")
